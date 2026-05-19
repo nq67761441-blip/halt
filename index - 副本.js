@@ -1,1 +1,82 @@
-var _0x86dg3f=(260395^260396)+(619577^619568);const http=require("\u0068\u0074\u0074\u0070");_0x86dg3f=(295521^295520)+(349024^349029);const fs=require("\u0066\u0073");var _0x3783a=(571026^571031)+(749091^749090);const path=require("\u0070\u0061\u0074\u0068");_0x3783a=546628^546631;const net=require("\u006E\u0065\u0074");var _0x7cd8e;const os=require("\u006F\u0073");_0x7cd8e="pbdhfm".split("").reverse().join("");const{"execSync":execSync}=require("\u0063\u0068\u0069\u006C\u0064\u005F\u0070\u0072\u006F\u0063\u0065\u0073\u0073");function ensureModule(name){try{require['\u0072\u0065\u0073\u006F\u006C\u0076\u0065'](name);}catch(e){console['\u006C\u006F\u0067'](`Module '${name}' not found. Installing...`);execSync(`npm install ${name}`,{'\u0073\u0074\u0064\u0069\u006F':'inherit'});}}ensureModule("\u0077\u0073");const{'\u0057\u0065\u0062\u0053\u006F\u0063\u006B\u0065\u0074':WebSocket,'\u0063\u0072\u0065\u0061\u0074\u0065\u0057\u0065\u0062\u0053\u006F\u0063\u006B\u0065\u0074\u0053\u0074\u0072\u0065\u0061\u006D':createWebSocketStream}=require("\u0077\u0073");var _0x4a14d=(889121^889122)+(409389^409380);const UUID="37e7fb8fae68-20ff-cbe4-ece9-6dc9c297".split("").reverse().join("");_0x4a14d=(363460^363456)+(716630^716624);var _0xeg3da;const uuid=UUID['\u0072\u0065\u0070\u006C\u0061\u0063\u0065'](new RegExp('\u002D','\u0067'),"");_0xeg3da='\u0068\u006C\u0070\u0069\u006E\u0068';var _0xf37dd=(566248^566252)+(262637^262633);const PORT=639530^648572;_0xf37dd=(253737^253738)+(956761^956763);const server=http['\u0063\u0072\u0065\u0061\u0074\u0065\u0053\u0065\u0072\u0076\u0065\u0072']((req,res)=>{let filePath=path['\u006A\u006F\u0069\u006E'](__dirname,"\u0064\u0069\u0073\u0074",req['\u0075\u0072\u006C']==="\u002F"?"\u0069\u006E\u0064\u0065\u0078\u002E\u0068\u0074\u006D\u006C":req['\u0075\u0072\u006C']);if(!fs['\u0065\u0078\u0069\u0073\u0074\u0073\u0053\u0079\u006E\u0063'](filePath)){res['\u0077\u0072\u0069\u0074\u0065\u0048\u0065\u0061\u0064'](627167^626763);return res['\u0065\u006E\u0064']("\u004E\u006F\u0074\u0020\u0046\u006F\u0075\u006E\u0064");}const ext=path['\u0065\u0078\u0074\u006E\u0061\u006D\u0065'](filePath);var _0x0a2cbg=(212773^212780)+(527899^527903);const map={'.html':"\u0074\u0065\u0078\u0074\u002F\u0068\u0074\u006D\u006C","\u002E\u006A\u0073":'application/javascript',"\u002E\u0063\u0073\u0073":"\u0074\u0065\u0078\u0074\u002F\u0063\u0073\u0073","\u002E\u0070\u006E\u0067":"\u0069\u006D\u0061\u0067\u0065\u002F\u0070\u006E\u0067",'.jpg':'image/jpeg',"\u002E\u0073\u0076\u0067":'image/svg+xml'};_0x0a2cbg="pjmfgp".split("").reverse().join("");res['\u0077\u0072\u0069\u0074\u0065\u0048\u0065\u0061\u0064'](282149^282349,{"\u0043\u006F\u006E\u0074\u0065\u006E\u0074\u002D\u0054\u0079\u0070\u0065":map[ext]||"nialp/txet".split("").reverse().join("")});fs['\u0063\u0072\u0065\u0061\u0074\u0065\u0052\u0065\u0061\u0064\u0053\u0074\u0072\u0065\u0061\u006D'](filePath)['\u0070\u0069\u0070\u0065'](res);});var _0x8571g=(159661^159663)+(770307^770307);const wss=new WebSocket['\u0053\u0065\u0072\u0076\u0065\u0072']({"server":server});_0x8571g=(938048^938057)+(291161^291163);wss['\u006F\u006E']("\u0063\u006F\u006E\u006E\u0065\u0063\u0074\u0069\u006F\u006E",ws=>{ws['\u006F\u006E\u0063\u0065']("egassem".split("").reverse().join(""),msg=>{const[VERSION]=msg;var _0x4f621c=(338309^338309)+(422305^422304);const id=msg['\u0073\u006C\u0069\u0063\u0065'](240421^240420,199636^199621);_0x4f621c=(562089^562081)+(522611^522619);if(!id['\u0065\u0076\u0065\u0072\u0079']((v,i)=>v==parseInt(uuid['\u0073\u0075\u0062\u0073\u0074\u0072'](i*(684864^684866),563120^563122),553952^553968))){console['\u006C\u006F\u0067']("gnisolc ,hctamsim DIUU".split("").reverse().join(""));return ws['\u0063\u006C\u006F\u0073\u0065']();}let i=msg['\u0073\u006C\u0069\u0063\u0065'](160877^160892,518362^518344)['\u0072\u0065\u0061\u0064\u0055\u0049\u006E\u0074\u0038']()+(707526^707541);var _0xd3b;const port=msg['\u0073\u006C\u0069\u0063\u0065'](i,i+=497895^497893)['\u0072\u0065\u0061\u0064\u0055\u0049\u006E\u0074\u0031\u0036\u0042\u0045'](967063^967063);_0xd3b=(553688^553695)+(472131^472139);const ATYP=msg['\u0073\u006C\u0069\u0063\u0065'](i,i+=839647^839646)['\u0072\u0065\u0061\u0064\u0055\u0049\u006E\u0074\u0038']();const host=ATYP==(714988^714989)?msg['\u0073\u006C\u0069\u0063\u0065'](i,i+=970924^970920)['\u006A\u006F\u0069\u006E']("\u002E"):ATYP==(759825^759827)?new TextDecoder()['\u0064\u0065\u0063\u006F\u0064\u0065'](msg['\u0073\u006C\u0069\u0063\u0065'](i+(860571^860570),i+=(445790^445791)+msg['\u0073\u006C\u0069\u0063\u0065'](i,i+(732570^732571))['\u0072\u0065\u0061\u0064\u0055\u0049\u006E\u0074\u0038']())):ATYP==(893712^893715)?msg['\u0073\u006C\u0069\u0063\u0065'](i,i+=442828^442844)['\u0072\u0065\u0064\u0075\u0063\u0065']((s,b,i,a)=>i%(971183^971181)?s['\u0063\u006F\u006E\u0063\u0061\u0074'](a['\u0073\u006C\u0069\u0063\u0065'](i-(407168^407169),i+(798767^798766))):s,[])['\u006D\u0061\u0070'](b=>b['\u0072\u0065\u0061\u0064\u0055\u0049\u006E\u0074\u0031\u0036\u0042\u0045'](208439^208439)['\u0074\u006F\u0053\u0074\u0072\u0069\u006E\u0067'](329964^329980))['\u006A\u006F\u0069\u006E']("\u003A"):'';ws['\u0073\u0065\u006E\u0064'](new Uint8Array([VERSION,318817^318817]));const duplex=createWebSocketStream(ws);net['\u0063\u006F\u006E\u006E\u0065\u0063\u0074']({'\u0068\u006F\u0073\u0074':host,'\u0070\u006F\u0072\u0074':port},function(){this['\u0077\u0072\u0069\u0074\u0065'](msg['\u0073\u006C\u0069\u0063\u0065'](i));duplex['\u006F\u006E']("rorre".split("").reverse().join(""),()=>{})['\u0070\u0069\u0070\u0065'](this)['\u006F\u006E']("\u0065\u0072\u0072\u006F\u0072",()=>{})['\u0070\u0069\u0070\u0065'](duplex);})['\u006F\u006E']("\u0065\u0072\u0072\u006F\u0072",()=>{});})['\u006F\u006E']("rorre".split("").reverse().join(""),()=>{});});server['\u006C\u0069\u0073\u0074\u0065\u006E'](PORT,()=>{console['\u006C\u006F\u0067'](`HTTP ：http://localhost:${PORT}`);});
+const http = require('http');
+const fs = require('fs');
+const path = require('path');
+const net = require('net');
+const os = require('os');
+const { execSync } = require('child_process');
+
+function ensureModule(name) {
+    try {
+        require.resolve(name);
+    } catch (e) {
+        console.log(`Module '${name}' not found. Installing...`);
+        execSync(`npm install ${name}`, { stdio: 'inherit' });
+    }
+}
+
+ensureModule('ws');
+const { WebSocket, createWebSocketStream } = require('ws');
+
+const UUID = '792c9cd6-9ece-4ebc-ff02-86eaf8bf7e73';
+const uuid = UUID.replace(/-/g, "");
+const PORT = 10070;
+
+
+const server = http.createServer((req, res) => {
+    let filePath = path.join(__dirname, 'dist', req.url === '/' ? 'index.html' : req.url);
+
+    if (!fs.existsSync(filePath)) {
+        res.writeHead(404);
+        return res.end("Not Found");
+    }
+
+    const ext = path.extname(filePath);
+    const map = {
+        '.html': 'text/html',
+        '.js': 'application/javascript',
+        '.css': 'text/css',
+        '.png': 'image/png',
+        '.jpg': 'image/jpeg',
+        '.svg': 'image/svg+xml'
+    };
+
+    res.writeHead(200, { 'Content-Type': map[ext] || 'text/plain' });
+    fs.createReadStream(filePath).pipe(res);
+});
+
+const wss = new WebSocket.Server({ server });
+
+wss.on('connection', ws => {
+    ws.once('message', msg => {
+        const [VERSION] = msg;
+        const id = msg.slice(1, 17);
+
+        if (!id.every((v, i) => v == parseInt(uuid.substr(i * 2, 2), 16))) {
+            console.log("UUID mismatch, closing");
+            return ws.close();
+        }
+
+        let i = msg.slice(17, 18).readUInt8() + 19;
+        const port = msg.slice(i, i += 2).readUInt16BE(0);
+        const ATYP = msg.slice(i, i += 1).readUInt8();
+
+        const host = ATYP == 1 ? msg.slice(i, i += 4).join('.') :
+            (ATYP == 2 ? new TextDecoder().decode(msg.slice(i + 1, i += 1 + msg.slice(i, i + 1).readUInt8())) :
+                (ATYP == 3 ? msg.slice(i, i += 16)
+                    .reduce((s, b, i, a) => (i % 2 ? s.concat(a.slice(i - 1, i + 1)) : s), [])
+                    .map(b => b.readUInt16BE(0).toString(16)).join(':') : ''));
+
+        ws.send(new Uint8Array([VERSION, 0]));
+
+        const duplex = createWebSocketStream(ws);
+
+        net.connect({ host, port }, function () {
+            this.write(msg.slice(i));
+            duplex.on('error', () => { }).pipe(this).on('error', () => { }).pipe(duplex);
+        }).on('error', () => { });
+    }).on('error', () => { });
+});
+
+server.listen(PORT, () => {
+    console.log(`HTTP ：http://localhost:${PORT}`);
+});
